@@ -14,15 +14,16 @@
     "frontend",
     "edge"
   ],
-	"scripts": {
-  "dev": "astro dev --port 1111",
-  "start": "astro dev --port 1111",
-  "build": "astro build",
-  "preview": "astro preview",
-  "check": "pnpm run check:astro && pnpm run check:worker",
-  "check:astro": "astro check",
-  "check:worker": "tsc --noEmit -p worker/tsconfig.json",
-  "test": "vitest run"
+  "scripts": {
+    "dev": "astro dev --port 1111",
+    "start": "astro dev --port 1111",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "pnpm run check:astro && pnpm run check:worker",
+    "check:astro": "astro check",
+    "check:worker": "tsc --noEmit -p worker/tsconfig.json",
+    "test": "vitest run",
+    "test:ci": "vitest run --coverage"
   },
   "devDependencies": {
     "@actions/core": "3.0.1",
@@ -66,6 +67,7 @@
     "@types/react-dom": "19.0.4",
     "@types/unist": "3.0.3",
     "@typescript-eslint/parser": "8.59.3",
+    "@vitest/coverage-v8": "4.1.6",
     "agents": "0.12.3",
     "algoliasearch": "5.52.1",
     "astro": "6.3.1",
@@ -157,3 +159,9 @@
     "vitest": "4.1.6",
     "wrangler": "4.92.0",
     "zod": "4.4.3"
+  },
+  "packageManager": "pnpm@9.9.0",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
