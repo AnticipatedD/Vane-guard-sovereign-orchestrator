@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "vane-guard-sovereign-orchestrator",
+  "account_id": "b54f07a6c269ecca2fa60f1ae4920c99",
   "compatibility_date": "2026-11-18",
   "compatibility_flags": ["nodejs_compat"],
   "main": "./worker/index.ts",
@@ -20,4 +21,28 @@
   "observability": {
     "enabled": true
   }
+
+  "observability": {
+    "enabled": false,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": false,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": false,
+      "head_sampling_rate": 1,
+      "destinations": [
+        "harigov63"
+      ],
+      "persist": true
+    },
+    "issues": {
+      "enabled": false
+    }
+  },
+  // ...
 }
