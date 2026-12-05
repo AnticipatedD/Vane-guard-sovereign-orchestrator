@@ -18,6 +18,9 @@
   "r2_buckets": [
     { "binding": "MIDDLECACHE", "bucket_name": "middlecache" }
   ],
+  "observability": {
+    "enabled": true
+  }
 
   "observability": {
     "enabled": false,
